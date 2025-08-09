@@ -1,0 +1,15 @@
+# Python cache
+day/**/__pycache__/
+day/**.py[cod]
+day/**$py.class
+
+# Virtual environment
+day/venv/
+day/.env/
+day/.venv/
+
+# Distribution / packaging
+day/build/
+day/dist/
+day/*.egg-info/
+
