@@ -1,7 +1,10 @@
-# Python cache
+##############################
+# Python / Django
+##############################
+# Byte-compiled / optimized / DLL files
 day/**/__pycache__/
-day/**.py[cod]
-day/**$py.class
+day/**/*.py[cod]
+day/**/*$py.class
 
 # Virtual environment
 day/venv/
@@ -12,4 +15,39 @@ day/.venv/
 day/build/
 day/dist/
 day/*.egg-info/
+
+# Django stuff
+**/*.log
+**/db.sqlite3
+**/media/
+**/staticfiles/
+
+##############################
+# React Native
+##############################
+# Dependencies
+night/node_modules/
+night/npm-debug.log*
+night/yarn-debug.log*
+night/yarn-error.log*
+
+# Metro / Watchman
+night/.expo/
+night/.expo-shared/
+night/.expo-settings.json
+night/.watchmanconfig
+
+# Build artifacts
+night/ios/Pods/
+night/ios/build/
+night/android/.gradle/
+night/android/app/build/
+
+# OS files
+night/.DS_Store
+night/Thumbs.db
+
+# Environment files
+night/.env
+night/.env.*.local
 
