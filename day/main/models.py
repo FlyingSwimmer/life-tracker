@@ -17,7 +17,7 @@ class MetricRecord(models.Model):
     record: models.CharField = models.CharField(max_length=64, null=False, blank=False)
     date: models.DateField = models.DateField(auto_now_add=True)
     
-    create_at: models.DateTimeField = models.DateTimeField(auto_now_add=True)
+    created_at: models.DateTimeField = models.DateTimeField(auto_now_add=True)
     updated_at: models.DateTimeField = models.DateTimeField(auto_now=True)
     
     def __str__(self):
