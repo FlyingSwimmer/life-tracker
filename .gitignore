@@ -17,10 +17,10 @@ day/dist/
 day/*.egg-info/
 
 # Django stuff
-**/*.log
-**/db.sqlite3
-**/media/
-**/staticfiles/
+day/db.sqlite3
+day/**/*.log
+day/**/media/
+day/**/staticfiles/
 
 ##############################
 # React Native
@@ -36,6 +36,9 @@ night/.expo/
 night/.expo-shared/
 night/.expo-settings.json
 night/.watchmanconfig
+night/dist/
+night/web-build/
+night/expo-env.d.ts
 
 # Build artifacts
 night/ios/Pods/
@@ -46,8 +49,22 @@ night/android/app/build/
 # OS files
 night/.DS_Store
 night/Thumbs.db
-
+night/*.pem
 # Environment files
 night/.env
 night/.env.*.local
 
+# Native
+night/.kotlin/
+night/*.orig.*
+night/*.jks
+night/*.p8
+night/*.p12
+night/*.key
+night/*.mobileprovision
+
+# Metro
+night/.metro-health-check*
+
+# typescript
+night/*.tsbuildinfo

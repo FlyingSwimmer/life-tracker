@@ -18,8 +18,8 @@ export default function LoginScreen({ navigation }: any) {
   };
 
   return (
-    <View style={{ padding: 20 }}>
-      <TextInput placeholder="Username" value={username} onChangeText={setUsername} />
+    <View className="p-4">
+      <TextInput className="bg-red border-2" placeholder="Username" value={username} onChangeText={setUsername} />
       <TextInput
         placeholder="Password"
         secureTextEntry
